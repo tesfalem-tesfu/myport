@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Admin — Tesfalem</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">Tesfalem</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="admin.html" class="active">Admin</a></li>
+    </ul>
+
+    <div class="controls">
+      <button id="themeToggle" class="icon-btn" title="Toggle dark mode">🌙</button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="admin-panel">
+      <div id="loginCard" class="card">
+        <h2>Admin Login</h2>
+        <form id="loginForm">
+          <input name="username" placeholder="Username" required>
+          <input name="password" type="password" placeholder="Password" required>
+          <button class="btn" type="submit">Login</button>
+          <p id="loginResp" class="response"></p>
+        </form>
+      </div>
+
+      <div id="panel" style="display:none">
+        <div class="panel-header">
+          <h2>Messages</h2>
+          <button id="logoutBtn" class="btn outline">Logout</button>
+        </div>
+
+        <div id="messagesList"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/js/admin.js"></script>
+</body>
+</html>
